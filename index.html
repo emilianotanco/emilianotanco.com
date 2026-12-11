@@ -18,7 +18,7 @@ html,body{margin:0;background:#000}
 body{min-height:100vh;min-height:100dvh;display:grid;place-items:center;padding:calc(32px + env(safe-area-inset-top)) 20px calc(32px + env(safe-area-inset-bottom));font-family:"Roboto Condensed","Helvetica Neue",Arial,sans-serif}
 .wrap{display:grid;justify-items:center;gap:calc(var(--d)*.35);--d:min(200px,20vw)}
 .mail{display:inline-flex;align-items:center;gap:12px;color:#fff;text-decoration:none;font-weight:400;font-size:20px;letter-spacing:.3px;min-height:44px}
-.mail svg{width:30px;height:22px;fill:none;stroke:#fff;stroke-width:1.6}
+.mail svg{width:40px;height:30px;fill:none;stroke:#fff;stroke-width:1.6}
 main{display:grid;grid-template-columns:repeat(4,var(--d));gap:calc(var(--d)*.12);--d:min(200px,20vw);align-items:center;justify-items:center}
 .logo{display:block;width:var(--d);height:var(--d)}
 .logo img{width:100%;height:100%;display:block;object-fit:contain;padding:6%}
@@ -41,14 +41,13 @@ main{display:grid;grid-template-columns:repeat(4,var(--d));gap:calc(var(--d)*.12
   <a class="c book" href="https://emilianotanco.com/escoge"><span>book</span></a>
   <a class="c expo" href="https://drive.google.com/file/d/1oZw7gwdupzQxaa1w4BUP0_A8FBb1cHc2/view?usp=sharing"><span>expo</span></a>
 </main>
-<a class="mail" id="mail" href="#"><svg viewBox="0 0 30 22"><rect x="1" y="1" width="28" height="20"/><path d="m1 1 14 11L29 1M1 21l10-9m8 0 10 9"/></svg><span id="mail-t">411 (a) emilianotanco.com</span></a>
+<a class="mail" id="mail" href="#" aria-label="Escribir un correo"><svg viewBox="0 0 30 22"><rect x="1" y="1" width="28" height="20"/><path d="m1 1 14 11L29 1M1 21l10-9m8 0 10 9"/></svg></a>
 </div>
 <script>
 {
   const u = '411', d = 'emilianotanco.com', a = u + '@' + d;
   const m = document.getElementById('mail');
   m.href = 'mailto:' + a;
-  document.getElementById('mail-t').textContent = a;
 }
 </script>
 </body>
