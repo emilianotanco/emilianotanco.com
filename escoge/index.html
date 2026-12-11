@@ -270,7 +270,6 @@ footer a{margin-left:18px}
     <h2>Seleccionalismo</h2>
     <p class="def" lang="es">Es escoger <u>conscientemente</u> las coordenadas en las dimensiones y el balance entre los planos que gobiernan la experiencia humana.</p>
     <p class="def" lang="en">It is <u>consciously</u> choosing your coordinates across the dimensions and the balance between the planes that govern human experience.</p>
-    <p style="margin:36px 0 0"><a class="ghost" href="https://emilianotanco.com/seleccionalismo" id="sel-link"><span lang="es">Más sobre seleccionalismo</span><span lang="en">More on seleccionalismo</span> →</a></p>
   </div>
 </div></section>
 
@@ -317,7 +316,6 @@ footer a{margin-left:18px}
     document.documentElement.lang = l;
     document.getElementById('b-es').classList.toggle('on', l === 'es');
     document.getElementById('b-en').classList.toggle('on', l === 'en');
-    document.getElementById('sel-link').href = 'https://emilianotanco.com/seleccionalismo' + (l === 'en' ? '/en' : '');
     const s = l === 'en' ? 'I%20want%20to%20know%20more' : 'Quiero%20saber%20m%C3%A1s';
     document.querySelectorAll('.cta').forEach(a => a.href = 'mailto:escoge@emilianotanco.com?subject=' + s);
     try { localStorage.setItem('escoge-lang', l); } catch (e) {}
