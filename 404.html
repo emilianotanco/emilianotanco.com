@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Emiliano Tanco · 404</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#000000">
+<!-- Default icons: root "e". If the URL starts with /escoge, the script swaps in the bell icons. -->
+<link id="ic-ico" rel="icon" href="/img/e-favicon-v4.ico?v=4" sizes="any">
+<link id="ic-192" rel="icon" type="image/png" sizes="192x192" href="/img/e-icon-192-v4.png?v=4">
+<link id="ic-512" rel="icon" type="image/png" sizes="512x512" href="/img/e-icon-512-v4.png?v=4">
+<link id="ic-apple" rel="apple-touch-icon" sizes="180x180" href="/img/e-apple-180-v4.png?v=4">
+<script>
+(function(){
+  var p = location.pathname.toLowerCase();
+  if (p.indexOf('/escoge') === 0) {
+    document.documentElement.className = 'escoge';
+    var b = '/escoge/img/campana-';
+    document.getElementById('ic-ico').href = b + 'favicon-v4.ico?v=4';
+    document.getElementById('ic-192').href = b + 'icon-192-v4.png?v=4';
+    document.getElementById('ic-512').href = b + 'icon-512-v4.png?v=4';
+    document.getElementById('ic-apple').href = b + 'apple-180-v4.png?v=4';
+    document.title = 'Escoge · 404';
+  }
+})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Roboto+Condensed:wght@300;400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--sky:#38B6FF;--pink:#FF42A1;--navy:#004AAD;--ink:#EBE9E7}
+*{box-sizing:border-box}
+html,body{margin:0;background:#000;color:#fff}
+body{min-height:100vh;min-height:100dvh;display:grid;place-items:center;padding:calc(32px + env(safe-area-inset-top)) 22px calc(32px + env(safe-area-inset-bottom));font-family:"Roboto Condensed","Helvetica Neue",Arial,sans-serif;text-align:center}
+a{color:inherit}
+.site{display:none}
+html:not(.escoge) #root, html.escoge #escoge{display:grid}
+
+/* ---------- RAÍZ: emilianotanco.com ---------- */
+#root{justify-items:center;gap:28px;--d:min(170px,24vw)}
+#root .logo{width:calc(var(--d)*.75);height:calc(var(--d)*.75);display:block}
+#root .logo img{width:100%;height:100%;object-fit:contain}
+.num{display:flex;align-items:center;gap:calc(var(--d)*.12);font-weight:700;font-size:calc(var(--d)*1.15);line-height:1;letter-spacing:-2px}
+.zero{width:var(--d);height:var(--d);border-radius:50%;background:var(--pink);border:calc(var(--d)*.065) solid #fff;box-shadow:0 6px 18px rgba(0,0,0,.5);display:grid;place-items:center;font-size:calc(var(--d)*.2);letter-spacing:0;animation:coin 4.35s cubic-bezier(.45,0,.25,1) infinite}
+@keyframes coin{0%{transform:perspective(600px) rotateY(0)}40%{transform:perspective(600px) rotateY(720deg)}100%{transform:perspective(600px) rotateY(720deg)}}
+@media(prefers-reduced-motion:reduce){.zero{animation:none}}
+#root h1{font-size:clamp(24px,3.4vw,34px);font-weight:700;margin:0;line-height:1.15}
+#root p{font-size:clamp(17px,2vw,20px);font-weight:400;margin:0;color:#ccc;line-height:1.4;max-width:34ch}
+.go{display:flex;gap:18px;flex-wrap:wrap;justify-content:center;margin-top:6px}
+.pill{display:inline-flex;align-items:center;min-height:48px;padding:0 26px;border-radius:99px;border:3px solid #fff;color:#fff;text-decoration:none;font-weight:700;font-size:18px}
+.pill.sky{background:var(--sky)}.pill.pink{background:var(--pink)}.pill.navy{background:var(--navy)}
+.pill:focus-visible{outline:2px solid #fff;outline-offset:5px}
+
+/* ---------- ESCOGE: /escoge (sin animaciones) ---------- */
+#escoge{justify-items:center;gap:22px;color:var(--ink);position:relative;max-width:760px}
+.big{position:relative;display:grid;place-items:center;width:min(78vw,420px);aspect-ratio:1}
+.big::before{content:"";position:absolute;inset:0;border-radius:50%;background:var(--pink)}
+.big span{position:relative;font:400 clamp(110px,24vw,210px)/1 Anton,Impact,sans-serif;color:#000;letter-spacing:2px}
+#escoge h1{font:400 clamp(36px,6vw,64px)/1 Anton,Impact,sans-serif;margin:8px 0 0;letter-spacing:.5px;}
+#escoge p{font-weight:300;font-size:clamp(17px,2vw,21px);line-height:1.45;margin:0;max-width:40ch;color:#cfccc9}
+#escoge p b{font-weight:700;color:var(--ink)}
+.dims{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;font-size:14px;font-weight:700;text-transform:uppercase}
+.dims span{padding:5px 12px;color:#000}
+.dims .t{background:#F0B23C}.dims .r{background:var(--pink)}.dims .e{background:#47A0F5}
+.dims s{opacity:.75}
+.cta{display:inline-flex;align-items:center;min-height:52px;padding:0 30px;border-radius:99px;background:var(--pink);color:#000;text-decoration:none;font:700 18px "Roboto Condensed"}
+.alt{font-size:15px;color:#8a8886;text-decoration-color:#555;text-underline-offset:4px}
+.cta:focus-visible,.alt:focus-visible{outline:2px solid var(--ink);outline-offset:5px}
+</style>
+</head>
+<body>
+
+<!-- ===== emilianotanco.com ===== -->
+<div class="site" id="root">
+  <a class="logo" href="/" aria-label="Emiliano Tanco, home"><img src="/img/logo.svg" alt="Emiliano Tanco"></a>
+  <div class="num" aria-label="404"><span>4</span><span class="zero" aria-hidden="true">nothing</span><span>4</span></div>
+  <h1>No blog, no book, no expo here.<br>Just a zero.</h1>
+  <p>The page you're looking for left without a forwarding address. It happens in the best of families.</p>
+  <div class="go">
+    <a class="pill sky" href="/">back home</a>
+    <a class="pill pink" href="/escoge/">go to escoge</a>
+  </div>
+</div>
+
+<!-- ===== emilianotanco.com/escoge ===== -->
+<div class="site" id="escoge">
+  <div class="big" aria-label="404"><span>404</span></div>
+  <h1>get lost, you've chosen</h1>
+  <p>This page isn't in any dimension. We looked <b>in time</b>, <b>in relationships</b> and <b>in space</b>. Nothing. You chose coordinates that don't exist. Getting lost is a choice too.</p>
+
+  <div class="dims" aria-hidden="true">
+    <span class="t"><s>time</s></span><span class="r"><s>relationships</s></span><span class="e"><s>space</s></span>
+  </div>
+  <a class="cta" href="/escoge/">back to escoge</a>
+  <a class="alt" href="/">or go to emilianotanco.com</a>
+</div>
+
+</body>
+</html>
