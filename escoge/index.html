@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ESCOGE | Emiliano Tanco</title>
 <meta name="claude:search" content="Borrador de página web para el libro Escoge, un libro de filosofía práctica sobre tiempo, relaciones y espacio. Página de aterrizaje bilingüe español e inglés, fondo negro con acentos rosa, imágenes de la las tres dimensiones, el seleccionalismo, reseña y fecha de lanzamiento. Landing page de libro, sitio de autor.">
-<link rel="icon" href="/escoge/img/campana-favicon-v4.ico?v=4" sizes="any">
-<link rel="icon" type="image/png" sizes="192x192" href="/escoge/img/campana-icon-192-v4.png?v=4">
-<link rel="icon" type="image/png" sizes="512x512" href="/escoge/img/campana-icon-512-v4.png?v=4">
-<link rel="apple-touch-icon" sizes="180x180" href="/escoge/img/campana-apple-180-v4.png?v=4">
+<link rel="icon" href="/escoge/img/campana-favicon-v5.ico?v=5" sizes="any">
+<link rel="icon" type="image/png" sizes="192x192" href="/escoge/img/campana-icon-192-v5.png?v=5">
+<link rel="icon" type="image/png" sizes="512x512" href="/escoge/img/campana-icon-512-v5.png?v=5">
+<link rel="apple-touch-icon" sizes="180x180" href="/escoge/img/campana-apple-180-v5.png?v=5">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Roboto+Condensed:wght@300;400;700&display=swap" rel="stylesheet">
 <style>
@@ -122,8 +122,7 @@ footer a{margin-left:18px}
 /* v3 */
 .launch{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:20px 28px;margin:0}
 .date{--f:clamp(34px,4vw,48px);display:flex;align-items:center;gap:16px;margin:0}
-.date .bell{flex:none;width:calc(var(--f)*.82 + 24px);height:calc(var(--f)*.82 + 24px);border-radius:50%;background:var(--pink);display:grid;place-items:center}
-.date .bell svg{width:50%;height:50%}
+.date .bell{flex:none;width:calc(var(--f)*.82 + 24px);height:calc(var(--f)*.82 + 24px);border-radius:50%;display:block;object-fit:cover}
 .date>span:last-child{display:flex;flex-direction:column;justify-content:space-between;height:calc(var(--f)*.82 + 24px)}
 .date b{display:block;font:400 var(--f)/.82 Anton,sans-serif;letter-spacing:1px;margin-top:calc(var(--f)*-.02)}
 .date small{display:block;font-size:14px;line-height:1;color:var(--mute);margin:0}
@@ -192,7 +191,7 @@ footer a{margin-left:18px}
     </p>
     <div class="launch">
     <div class="date">
-      <span class="bell"><svg viewBox="0 0 24 24" fill="#fff"><path d="M12 22a2.5 2.5 0 0 0 2.5-2.5h-5A2.5 2.5 0 0 0 12 22Zm7-6V11a7 7 0 0 0-5.5-6.84V3a1.5 1.5 0 0 0-3 0v1.16A7 7 0 0 0 5 11v5l-2 2v1h18v-1Z"/></svg></span>
+      <img class="bell" src="img/campana.png" alt="">
       <span><b>27.9.27</b><small lang="es">Fecha de lanzamiento</small><small lang="en">Release date</small></span>
     </div>
     <div>
