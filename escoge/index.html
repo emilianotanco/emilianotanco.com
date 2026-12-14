@@ -121,12 +121,12 @@ footer a{margin-left:18px}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 /* v3 */
 .launch{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:20px 28px;margin:0}
-.date{display:flex;align-items:stretch;gap:16px;margin:0}
-.date .bell{flex:none;align-self:center;width:calc(clamp(34px,4vw,48px) + 38px);height:calc(clamp(34px,4vw,48px) + 38px);border-radius:50%;background:var(--pink);display:grid;place-items:center}
+.date{--f:clamp(34px,4vw,48px);display:flex;align-items:center;gap:16px;margin:0}
+.date .bell{flex:none;width:calc(var(--f)*.82 + 24px);height:calc(var(--f)*.82 + 24px);border-radius:50%;background:var(--pink);display:grid;place-items:center}
 .date .bell svg{width:50%;height:50%}
-.date b{display:block;line-height:1}
-.date b{font:clamp(34px,4vw,48px) Anton,sans-serif;font-weight:400;letter-spacing:1px}
-.date small{display:block;font-size:14px;color:var(--mute);margin-top:8px}
+.date>span:last-child{display:flex;flex-direction:column;justify-content:space-between;height:calc(var(--f)*.82 + 24px)}
+.date b{display:block;font:400 var(--f)/.82 Anton,sans-serif;letter-spacing:1px;margin-top:calc(var(--f)*-.02)}
+.date small{display:block;font-size:14px;line-height:1;color:var(--mute);margin:0}
 .hook{background:var(--pink);color:#000;border:0;padding:90px 0}
 .hook p{font:clamp(34px,5vw,68px)/1.08 Anton,sans-serif;margin:0;max-width:20ch}
 .intro{max-width:760px}
