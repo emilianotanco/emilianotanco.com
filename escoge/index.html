@@ -5,6 +5,26 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ESCOGE | Emiliano Tanco</title>
 <meta name="claude:search" content="Borrador de página web para el libro Escoge, un libro de filosofía práctica sobre tiempo, relaciones y espacio. Página de aterrizaje bilingüe español e inglés, fondo negro con acentos rosa, imágenes de la las tres dimensiones, el seleccionalismo, reseña y fecha de lanzamiento. Landing page de libro, sitio de autor.">
+<!--OG-->
+<meta name="description" content="Strategic framework of human experience: a field guide to seleccionalismo">
+<link rel="canonical" href="https://emilianotanco.com/escoge/">
+<link rel="alternate" hreflang="es" href="https://emilianotanco.com/escoge/es/">
+<link rel="alternate" hreflang="en" href="https://emilianotanco.com/escoge/en/">
+<link rel="alternate" hreflang="x-default" href="https://emilianotanco.com/escoge/">
+<meta property="og:type" content="book">
+<meta property="og:site_name" content="Emiliano Tanco">
+<meta property="og:url" content="https://emilianotanco.com/escoge/">
+<meta property="og:title" content="ESCOGE | Emiliano Tanco">
+<meta property="og:description" content="Strategic framework of human experience: a field guide to seleccionalismo">
+<meta property="og:image" content="https://emilianotanco.com/escoge/img/og-escoge-en-v1.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ESCOGE, Emiliano Tanco">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="es_ES">
+<meta name="twitter:card" content="summary_large_image">
+<!--/OG-->
 <link rel="icon" href="/escoge/img/campana-favicon-v5.ico?v=5" sizes="any">
 <link rel="icon" type="image/png" sizes="192x192" href="/escoge/img/campana-icon-192-v5.png?v=5">
 <link rel="icon" type="image/png" sizes="512x512" href="/escoge/img/campana-icon-512-v5.png?v=5">
@@ -224,7 +244,7 @@ footer a{margin-left:18px}
     </p>
     <div class="launch">
     <div class="date">
-      <img class="bell" src="img/campana.png" alt="">
+      <img class="bell" src="/escoge/img/campana.png" alt="">
       <span><b>27.9.27</b><small lang="es">Fecha de lanzamiento</small><small lang="en">Release date</small></span>
     </div>
     <div>
@@ -236,8 +256,8 @@ footer a{margin-left:18px}
     </div>
   </div>
   <div class="stage">
-    <img class="book3d" lang="es" src="img/tapa3d-es.webp" alt="Portada del libro Escoge de Emiliano Tanco">
-    <img class="book3d" lang="en" src="img/tapa3d-en.webp" alt="Escoge book cover by Emiliano Tanco">
+    <img class="book3d" lang="es" src="/escoge/img/tapa3d-es.webp" alt="Portada del libro Escoge de Emiliano Tanco">
+    <img class="book3d" lang="en" src="/escoge/img/tapa3d-en.webp" alt="Escoge book cover by Emiliano Tanco">
   </div>
 </div></header>
 
@@ -403,8 +423,8 @@ footer a{margin-left:18px}
 </div></section>
 
 <section class="final" id="contacto"><div class="w">
-  <img class="cover" lang="es" src="img/tapa-es.webp" alt="Portada de Escoge">
-  <img class="cover" lang="en" src="img/tapa-en.webp" alt="Escoge cover">
+  <img class="cover" lang="es" src="/escoge/img/tapa-es.webp" alt="Portada de Escoge">
+  <img class="cover" lang="en" src="/escoge/img/tapa-en.webp" alt="Escoge cover">
   <h2>27.9.27</h2>
   <a class="cta" id="cta2" href="mailto:escoge@emilianotanco.com?subject=Quiero%20saber%20m%C3%A1s">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="m3 6 9 7 9-7"/></svg>
@@ -432,7 +452,9 @@ footer a{margin-left:18px}
   document.getElementById('b-en').addEventListener('click', () => set('en'));
   let saved = 'es';
   try { saved = localStorage.getItem('escoge-lang') || 'es'; } catch (e) {}
-  set(saved);
+  const forced = document.documentElement.dataset.page;
+  set(forced || saved);
+  if (forced) ['es','en'].forEach(l => document.getElementById('b-' + l).addEventListener('click', () => history.replaceState(null, '', '/escoge/' + l + '/' + location.hash)));
 }
 </script>
 <script>
