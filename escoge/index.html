@@ -184,6 +184,19 @@ footer a{margin-left:18px}
 .compass b{font-weight:700}.compass .a{color:var(--blue)}
 .compass small{display:block;font-size:18px;color:var(--blue);font-weight:700;margin-top:6px}
 .compass p{margin:0 0 30px}
+.planos-wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:48px;align-items:center;margin:40px 0 56px}
+.pl{display:block;width:100%;max-width:400px;height:auto;margin:0 auto}
+.pl .lay{cursor:pointer;outline:none;transition:opacity .25s}
+.pl .lift{transition:transform .3s ease}.pl .lay.on .lift{transform:translateY(-16px)}
+.pl.focus .lay{opacity:.22}.pl.focus .lay.on{opacity:1}
+.pkeys{display:flex;flex-direction:column;gap:14px}
+.pkeys button{display:flex;align-items:center;gap:20px;background:none;border:1px solid #2a2a2a;border-radius:16px;padding:14px 18px;color:var(--ink);cursor:pointer;text-align:left;font:inherit;transition:border-color .2s,background .2s,opacity .2s}
+.pkeys .ic{flex:none;width:72px;height:72px;border-radius:16px;background:var(--c);display:grid;place-items:center}
+.pkeys .ic svg{width:44px;height:44px}
+.pkeys .d{font:400 clamp(30px,3.4vw,44px)/1 Anton,sans-serif}
+.pkeys button:hover,.pkeys button[aria-pressed=true]{border-color:var(--c);background:#0d0d0d}
+.pkeys.focus button[aria-pressed=false]{opacity:.4}
+@media(max-width:760px){.planos-wrap{grid-template-columns:1fr;gap:28px}.pkeys{flex-direction:row;justify-content:center}.pkeys button{flex-direction:column;gap:10px;padding:12px;border-radius:14px}.pkeys .ic{width:60px;height:60px}.pkeys .ic svg{width:36px;height:36px}.pkeys .d{font-size:22px}}
 </style>
 </head>
 <body>
@@ -330,11 +343,19 @@ footer a{margin-left:18px}
 <section id="planos"><div class="w">
   <p class="kick"><span lang="es">Alma, mente y cuerpo</span><span lang="en">Soul, mind and body</span></p>
   <h2><span lang="es">Tus planos</span><span lang="en">Your planes</span></h2>
-  <div class="planes">
-    <div class="plane"><div class="ic" style="background:var(--pink)"><svg viewBox="0 0 24 24"><path d="M12 2l2.6 4.5H20l-2.7 4.6L20 15.5h-5.4L12 20l-2.6-4.5H4l2.7-4.4L4 6.5h5.4z"/></svg></div><div class="d"><span lang="es">Alma</span><span lang="en">Soul</span></div></div>
-    <div class="plane"><div class="ic" style="background:var(--yel)"><svg viewBox="0 0 24 24"><path d="M9 3a4 4 0 0 0-4 4 4 4 0 0 0-2 7 4 4 0 0 0 5 5 3 3 0 0 0 3 2V3.5A3 3 0 0 0 9 3Zm6 0a3 3 0 0 0-2 .5V21a3 3 0 0 0 3-2 4 4 0 0 0 5-5 4 4 0 0 0-2-7 4 4 0 0 0-4-4Z"/></svg></div><div class="d"><span lang="es">Mente</span><span lang="en">Mind</span></div></div>
-    <div class="plane"><div class="ic" style="background:var(--blue)"><svg viewBox="0 0 24 24"><circle cx="12" cy="4" r="2.2"/><path d="M8 8h8v7h-2v7h-4v-7H8z"/></svg></div><div class="d"><span lang="es">Cuerpo</span><span lang="en">Body</span></div></div>
-  </div>
+  <div class="planos-wrap"><svg class="pl" viewBox="110 0 380 620" role="group" aria-label="alma / soul, mente / mind, cuerpo / body"><line x1="300" y1="10" x2="300" y2="600" stroke="#EBE9E7" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round"/><g class="lay" data-p="c" tabindex="0" role="button" aria-label="cuerpo / body"><g class="lift">
+    <g transform="translate(0 14)"><rect transform="matrix(.866 .5 -.866 .5 300 370)" width="200" height="200" rx="34" fill="#2c6aa8"/></g>
+    <rect transform="matrix(.866 .5 -.866 .5 300 370)" width="200" height="200" rx="34" fill="#47A0F5"/>
+    <g transform="translate(300 470) scale(4.2) translate(-12 -12.4)"><circle cx="12" cy="4.6" r="2.4" fill="#fff"/><path d="M8.2 8h7.6a1.6 1.6 0 0 1 1.6 1.6V15h-1.6v-4.6h-.6V21.5h-2.5v-6.3h-1.4v6.3H8.8V10.4h-.6V15H6.6V9.6A1.6 1.6 0 0 1 8.2 8Z" fill="#fff"/></g>
+  </g></g><g class="lay" data-p="m" tabindex="0" role="button" aria-label="mente / mind"><g class="lift">
+    <g transform="translate(0 14)"><rect transform="matrix(.866 .5 -.866 .5 300 200)" width="200" height="200" rx="34" fill="#a87a22"/></g>
+    <rect transform="matrix(.866 .5 -.866 .5 300 200)" width="200" height="200" rx="34" fill="#F0B23C"/>
+    <g transform="translate(300 300) scale(4.2) translate(-12 -12.4)"><path d="M12 4.2a2.9 2.9 0 0 0-4.6 1.3 3 3 0 0 0-3 3.7 3 3 0 0 0-.6 4.6 3 3 0 0 0 2.2 4.3 3 3 0 0 0 4.4 1.8A2.4 2.4 0 0 0 12 19.2a2.4 2.4 0 0 0 1.6.7 3 3 0 0 0 4.4-1.8 3 3 0 0 0 2.2-4.3 3 3 0 0 0-.6-4.6 3 3 0 0 0-3-3.7A2.9 2.9 0 0 0 12 4.2Z" fill="none" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/><path d="M12 4.2v15M8.6 8.4a2.4 2.4 0 0 1 3.4 0M6.4 12.6a2.4 2.4 0 0 1 2.6-2.2M8 16.2a2.4 2.4 0 0 1 4-1.4M15.4 8.4a2.4 2.4 0 0 0-3.4 0M17.6 12.6a2.4 2.4 0 0 0-2.6-2.2M16 16.2a2.4 2.4 0 0 0-4-1.4" fill="none" stroke="#fff" stroke-width="1.3" stroke-linecap="round"/></g>
+  </g></g><g class="lay" data-p="a" tabindex="0" role="button" aria-label="alma / soul"><g class="lift">
+    <g transform="translate(0 14)"><rect transform="matrix(.866 .5 -.866 .5 300 30)" width="200" height="200" rx="34" fill="#b02a6e"/></g>
+    <rect transform="matrix(.866 .5 -.866 .5 300 30)" width="200" height="200" rx="34" fill="#FF42A1"/>
+    <g transform="translate(300 130) scale(4.2) translate(-12 -12.4)"><polygon points="12.0,1.9 15.1,7.1 21.1,7.2 18.1,12.4 21.1,17.6 15.1,17.7 12.0,22.9 9.0,17.7 2.9,17.6 5.9,12.4 2.9,7.1 8.9,7.1" fill="#fff"/></g>
+  </g></g></svg><div class="pkeys"><button type="button" data-p="a" style="--c:#FF42A1"><span class="ic"><svg viewBox="0 0 24 24"><polygon points="12.0,1.9 15.1,7.1 21.1,7.2 18.1,12.4 21.1,17.6 15.1,17.7 12.0,22.9 9.0,17.7 2.9,17.6 5.9,12.4 2.9,7.1 8.9,7.1" fill="#fff"/></svg></span><span class="d"><span lang="es">alma</span><span lang="en">soul</span></span></button><button type="button" data-p="m" style="--c:#F0B23C"><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 4.2a2.9 2.9 0 0 0-4.6 1.3 3 3 0 0 0-3 3.7 3 3 0 0 0-.6 4.6 3 3 0 0 0 2.2 4.3 3 3 0 0 0 4.4 1.8A2.4 2.4 0 0 0 12 19.2a2.4 2.4 0 0 0 1.6.7 3 3 0 0 0 4.4-1.8 3 3 0 0 0 2.2-4.3 3 3 0 0 0-.6-4.6 3 3 0 0 0-3-3.7A2.9 2.9 0 0 0 12 4.2Z" fill="none" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/><path d="M12 4.2v15M8.6 8.4a2.4 2.4 0 0 1 3.4 0M6.4 12.6a2.4 2.4 0 0 1 2.6-2.2M8 16.2a2.4 2.4 0 0 1 4-1.4M15.4 8.4a2.4 2.4 0 0 0-3.4 0M17.6 12.6a2.4 2.4 0 0 0-2.6-2.2M16 16.2a2.4 2.4 0 0 0-4-1.4" fill="none" stroke="#fff" stroke-width="1.3" stroke-linecap="round"/></svg></span><span class="d"><span lang="es">mente</span><span lang="en">mind</span></span></button><button type="button" data-p="c" style="--c:#47A0F5"><span class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="4.6" r="2.4" fill="#fff"/><path d="M8.2 8h7.6a1.6 1.6 0 0 1 1.6 1.6V15h-1.6v-4.6h-.6V21.5h-2.5v-6.3h-1.4v6.3H8.8V10.4h-.6V15H6.6V9.6A1.6 1.6 0 0 1 8.2 8Z" fill="#fff"/></svg></span><span class="d"><span lang="es">cuerpo</span><span lang="en">body</span></span></button></div></div>
   <div class="quotes">
     <p lang="es">Más allá de la felicidad y el sufrimiento, <b>hay paz</b>.</p>
     <p lang="es">Entre las emociones y los sentimientos hay un espacio, <b>ese espacio es tuyo</b>. Es donde la perspectiva te deja escoger.</p>
@@ -422,6 +443,14 @@ document.querySelectorAll('.ejes-wrap').forEach(w=>{
   const pick=d=>{pinned=pinned===d?null:d;show(pinned)};
   dims.forEach(g=>{g.addEventListener('mouseenter',()=>show(g.dataset.d));g.addEventListener('mouseleave',()=>show(pinned));g.addEventListener('click',()=>pick(g.dataset.d));g.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();pick(g.dataset.d)}})});
   keys.forEach(k=>{k.addEventListener('mouseenter',()=>show(k.dataset.d));k.addEventListener('mouseleave',()=>show(pinned));k.addEventListener('click',()=>pick(k.dataset.d))});
+});
+</script>
+<script>
+document.querySelectorAll('.planos-wrap').forEach(w=>{
+  const svg=w.querySelector('.pl'),lays=svg.querySelectorAll('.lay'),kw=w.querySelector('.pkeys'),keys=kw.querySelectorAll('button');let pinned=null;
+  const show=p=>{svg.classList.toggle('focus',!!p);kw.classList.toggle('focus',!!p);lays.forEach(g=>g.classList.toggle('on',g.dataset.p===p));keys.forEach(k=>k.setAttribute('aria-pressed',k.dataset.p===p))};
+  const pick=p=>{pinned=pinned===p?null:p;show(pinned)};
+  [...lays,...keys].forEach(el=>{el.addEventListener('mouseenter',()=>show(el.dataset.p));el.addEventListener('mouseleave',()=>show(pinned));el.addEventListener('click',e=>{e.stopPropagation();pick(el.dataset.p)});el.addEventListener('keydown',e=>{if(el.tagName!=='BUTTON'&&(e.key==='Enter'||e.key===' ')){e.preventDefault();pick(el.dataset.p)}})});
 });
 </script>
 </body>
