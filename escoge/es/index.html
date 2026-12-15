@@ -475,5 +475,6 @@ document.querySelectorAll('.planos-wrap').forEach(w=>{
   [...lays,...keys].forEach(el=>{el.addEventListener('mouseenter',()=>show(el.dataset.p));el.addEventListener('mouseleave',()=>show(pinned));el.addEventListener('click',e=>{e.stopPropagation();pick(el.dataset.p)});el.addEventListener('keydown',e=>{if(el.tagName!=='BUTTON'&&(e.key==='Enter'||e.key===' ')){e.preventDefault();pick(el.dataset.p)}})});
 });
 </script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5101da9ecb0a438ea20ce1cec1be07a1"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
