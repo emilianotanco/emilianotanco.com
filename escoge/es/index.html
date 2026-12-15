@@ -217,6 +217,13 @@ footer a{margin-left:18px}
 .pkeys button:hover,.pkeys button[aria-pressed=true]{border-color:var(--c);background:#0d0d0d}
 .pkeys.focus button[aria-pressed=false]{opacity:.4}
 @media(max-width:760px){.planos-wrap{grid-template-columns:1fr;gap:28px}.pkeys{flex-direction:row;justify-content:center}.pkeys button{flex-direction:column;gap:10px;padding:12px;border-radius:14px}.pkeys .ic{width:60px;height:60px}.pkeys .ic svg{width:36px;height:36px}.pkeys .d{font-size:22px}}
+.o1{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.o1 article{border:1px solid #2a2a2a;border-radius:18px;padding:28px 26px 30px;transition:border-color .25s,background .25s}
+.o1 article:hover{border-color:var(--c);background:#0c0c0c}
+.o1 .n{font:400 22px/1 Anton,sans-serif;color:var(--c)}.o1 .ico{display:block;width:52px;height:52px;color:var(--c);margin:18px 0 20px}.o1 .ico svg{width:100%;height:100%}
+.o1 .ph{margin:0;font-weight:300;line-height:1.25;font-size:clamp(24px,2.4vw,32px)}.o1 .ph b{font-weight:700}.o1 .ph .a{color:var(--c);font-weight:700}
+.o1 .sb{margin:10px 0 0;color:var(--blue);font-weight:700;font-size:17px;line-height:1.3}
+@media(max-width:760px){.o1{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -384,14 +391,7 @@ footer a{margin-left:18px}
   </div>
 </div></section>
 
-<section><div class="w compass">
-  <p lang="es"><b>Todo cambia,</b> es como funciona la vida<small>suelta, fluye con el río de la vida</small></p>
-  <p lang="es">tu <span class="a">actitud</span> es lo que puedes <b>hacer</b><small>puedes elegir cómo quieres sentirte eligiendo lo que haces</small></p>
-  <p lang="es">tus <b>valores</b> son el compás<small>que hará más simple elegir</small></p>
-  <p lang="en"><b>Everything changes,</b> it's just how life works<small>let go, flow with the river of life</small></p>
-  <p lang="en">your <span class="a">attitude</span> is what you can <b>do</b><small>you can choose how you want to feel by choosing what you do</small></p>
-  <p lang="en">your <b>values</b> are the compass<small>that will make it easier to choose</small></p>
-</div></section>
+<section><div class="w"><div class="o1" lang="es"><article style="--c:var(--blue)"><span class="n">01</span><span class="ico"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9c4-4 8 4 12 0s8 4 12 0M4 17c4-4 8 4 12 0s8 4 12 0M4 25c4-4 8 4 12 0s8 4 12 0"/></svg></span><p class="ph"><b>Todo cambia,</b> es como funciona la vida</p><p class="sb">suelta, fluye con el río de la vida</p></article><article style="--c:var(--pink)"><span class="n">02</span><span class="ico"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="16" cy="5.5" r="2.8"/><path d="M16 10v9M8 12.5l8 2 8-2M16 19l-5 9M16 19l5 9"/></svg></span><p class="ph">tu <span class="a">actitud</span> es lo que puedes hacer ahora</p><p class="sb">puedes elegir cómo quieres sentirte eligiendo lo que haces</p></article><article style="--c:var(--yel)"><span class="n">03</span><span class="ico"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="16" cy="16" r="12"/><path d="M20.5 11.5 18 18l-6.5 2.5L14 14z"/><circle cx="16" cy="16" r="1.2"/></svg></span><p class="ph">tus <b>valores</b> son el compás</p><p class="sb">que hará más simple saber qué camino tomar</p></article></div><div class="o1" lang="en"><article style="--c:var(--blue)"><span class="n">01</span><span class="ico"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9c4-4 8 4 12 0s8 4 12 0M4 17c4-4 8 4 12 0s8 4 12 0M4 25c4-4 8 4 12 0s8 4 12 0"/></svg></span><p class="ph"><b>Everything changes,</b> it's just how life works</p><p class="sb">let go, flow with the river of life</p></article><article style="--c:var(--pink)"><span class="n">02</span><span class="ico"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="16" cy="5.5" r="2.8"/><path d="M16 10v9M8 12.5l8 2 8-2M16 19l-5 9M16 19l5 9"/></svg></span><p class="ph">your <span class="a">attitude</span> is what you can do now</p><p class="sb">you can choose how you want to feel by choosing what you do</p></article><article style="--c:var(--yel)"><span class="n">03</span><span class="ico"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="16" cy="16" r="12"/><path d="M20.5 11.5 18 18l-6.5 2.5L14 14z"/><circle cx="16" cy="16" r="1.2"/></svg></span><p class="ph">your <b>values</b> are the compass</p><p class="sb">that will make it easier to know which path to take</p></article></div></div></section>
 
 <section id="seleccionalismo"><div class="w">
   <p class="kick"><span lang="es">La estrategia</span><span lang="en">The strategy</span></p>
