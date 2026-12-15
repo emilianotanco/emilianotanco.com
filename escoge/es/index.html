@@ -60,6 +60,7 @@ nav ul a:hover{color:var(--ink)}
 .hero h1{font-size:clamp(84px,14vw,190px);line-height:.9}
 .hero .tag{font-size:clamp(24px,3.2vw,40px);font-weight:300;text-transform:uppercase;margin:10px 0 28px;line-height:1.1}
 .hero .tag b{font-weight:700}
+.hero .tag{white-space:nowrap}
 .hero .sub{font-size:clamp(19px,2vw,24px);border-top:1px solid #444;border-bottom:1px solid #444;padding:18px 0;margin:0 0 22px;line-height:1.35}
 .hero .sub a{font-weight:700;text-decoration-color:var(--pink);text-underline-offset:4px}
 .hero .lede{font-size:17px;color:#cfccc9;max-width:52ch;margin:0 0 32px}
@@ -474,6 +475,28 @@ document.querySelectorAll('.planos-wrap').forEach(w=>{
   const pick=p=>{pinned=pinned===p?null:p;show(pinned)};
   [...lays,...keys].forEach(el=>{el.addEventListener('mouseenter',()=>show(el.dataset.p));el.addEventListener('mouseleave',()=>show(pinned));el.addEventListener('click',e=>{e.stopPropagation();pick(el.dataset.p)});el.addEventListener('keydown',e=>{if(el.tagName!=='BUTTON'&&(e.key==='Enter'||e.key===' ')){e.preventDefault();pick(el.dataset.p)}})});
 });
+</script>
+<script>
+{
+  const fit = () => {
+    const h = document.querySelector('.hero h1'), t = document.querySelector('.hero .tag');
+    if (!h || !t) return;
+    const s = [...t.children].find(e => e.getClientRects().length);
+    if (!s) return;
+    const r = document.createRange(); r.selectNodeContents(h);
+    const W = r.getBoundingClientRect().width;
+    for (let i = 0; i < 3; i++) {
+      const w = s.getBoundingClientRect().width;
+      if (!w) return;
+      t.style.fontSize = (parseFloat(getComputedStyle(t).fontSize) * W / w) + 'px';
+    }
+  };
+  fit();
+  if (document.fonts) document.fonts.ready.then(fit);
+  addEventListener('load', fit);
+  addEventListener('resize', fit);
+  ['b-es','b-en'].forEach(id => { const b = document.getElementById(id); if (b) b.addEventListener('click', () => requestAnimationFrame(fit)); });
+}
 </script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5101da9ecb0a438ea20ce1cec1be07a1"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
