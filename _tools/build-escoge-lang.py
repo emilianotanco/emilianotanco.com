@@ -4,7 +4,7 @@ Correr desde la raíz del repo después de cada cambio en escoge/index.html."""
 import re
 src = open('escoge/index.html').read()
 ES_D = 'Visión estratégica universal a la existencia humana y guía práctica al seleccionalismo'
-EN_D = 'Strategic framework of human experience: a field guide to seleccionalismo'
+EN_D = 'Strategic framework of human experience: and a field guide to seleccionalismo'
 for l in ('es', 'en'):
     h = src.replace('<html lang="es">', f'<html lang="{l}" data-page="{l}">', 1)
     og = re.search(r'<!--OG-->.*?<!--/OG-->', h, re.S).group(0)
