@@ -61,6 +61,7 @@ nav ul a:hover{color:var(--ink)}
 .hero .tag{font-size:clamp(24px,3.2vw,40px);font-weight:300;text-transform:uppercase;margin:10px 0 28px;line-height:1.1}
 .hero .tag b{font-weight:700}
 .hero .tag{white-space:nowrap}
+@media(min-width:861px){.hero .sub,.hero .launch{max-width:var(--hw,none)}}
 .hero .sub{font-size:clamp(19px,2vw,24px);border-top:1px solid #444;border-bottom:1px solid #444;padding:18px 0;margin:0 0 22px;line-height:1.35}
 .hero .sub a{font-weight:700;text-decoration-color:var(--pink);text-underline-offset:4px}
 .hero .lede{font-size:17px;color:#cfccc9;max-width:52ch;margin:0 0 32px}
@@ -485,6 +486,7 @@ document.querySelectorAll('.planos-wrap').forEach(w=>{
     if (!s) return;
     const r = document.createRange(); r.selectNodeContents(h);
     const W = r.getBoundingClientRect().width;
+    h.parentElement.style.setProperty('--hw', W + 'px');
     for (let i = 0; i < 3; i++) {
       const w = s.getBoundingClientRect().width;
       if (!w) return;
