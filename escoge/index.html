@@ -226,8 +226,9 @@ footer .w>span:first-child{white-space:nowrap;font-size:min(14px,3.4vw)}footer .
 .o1 .ph{margin:0;font-weight:300;line-height:1.25;font-size:clamp(24px,2.4vw,32px)}.o1 .ph b{font-weight:700}.o1 .ph .a{color:var(--c);font-weight:700}
 .o1 .sb{margin:10px 0 0;color:var(--blue);font-weight:700;font-size:17px;line-height:1.3}
 @media(max-width:760px){.o1{grid-template-columns:1fr}}
-/* escritorio: texto + libro como bloque centrado; fecha y botón en una fila */
-@media(min-width:861px) and (hover:hover) and (pointer:fine){
+/* escritorio y iPad horizontal: texto + libro como bloque centrado; fecha y botón en una fila; círculo entero */
+@media(min-width:861px){
+.stage::before{right:0}
 .hero .w{grid-template-columns:max-content minmax(0,520px);justify-content:center;column-gap:clamp(40px,6vw,96px)}
 .hero .w>div:first-child{max-width:var(--hw,600px)}
 .launch{flex-wrap:nowrap;gap:16px}
