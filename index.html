@@ -4,19 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Emiliano Tanco</title>
-<meta name="claude:search" content="Página de inicio personal minimalista: logo en letra e y tres círculos de color con aro blanco que enlazan a blog, book y expo. Fondo negro, celeste, rosa y azul oscuro. Página de enlaces de autor.">
-<meta name="description" content="blog · book · expo">
+<meta name="description" content="escoge · neti neti · expo · blog">
 <link rel="canonical" href="https://emilianotanco.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Emiliano Tanco">
 <meta property="og:url" content="https://emilianotanco.com/">
 <meta property="og:title" content="Emiliano Tanco">
-<meta property="og:description" content="blog · book · expo">
-<meta property="og:image" content="https://emilianotanco.com/img/og-home-v1.jpg">
+<meta property="og:description" content="escoge · neti neti · expo · blog">
+<meta property="og:image" content="https://emilianotanco.com/img/og-home-v2.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Emiliano Tanco: blog, book, expo">
+<meta property="og:image:alt" content="Emiliano Tanco: Escoge, Neti neti, expo, blog">
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#000000">
@@ -24,46 +23,86 @@
 <link rel="icon" type="image/png" sizes="192x192" href="/img/e-icon-192-v4.png?v=4">
 <link rel="icon" type="image/png" sizes="512x512" href="/img/e-icon-512-v4.png?v=4">
 <link rel="apple-touch-icon" sizes="180x180" href="/img/e-apple-180-v4.png?v=4">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@400;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Antonio:wght@600&family=Inter+Tight:wght@800;900&family=Roboto+Condensed:wght@300;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:dark;--sky:#38B6FF;--pink:#FF42A1;--navy:#004AAD}
+:root{color-scheme:dark;--pink:#FF42A1;--ink:#EBE9E7;--p:max(16px,3vmin)}
 *{box-sizing:border-box;min-width:0}
-html,body{margin:0;background:#000}
-body{min-height:100vh;min-height:100dvh;display:grid;place-items:center;padding:calc(32px + env(safe-area-inset-top)) 20px calc(32px + env(safe-area-inset-bottom));font-family:"Roboto Condensed","Helvetica Neue",Arial,sans-serif}
-.wrap{display:grid;justify-items:center;gap:calc(var(--d)*.35);--d:min(200px,20vw)}
-.mail{display:inline-flex;align-items:center;gap:12px;color:#fff;text-decoration:none;font-weight:400;font-size:20px;letter-spacing:.3px;min-height:44px}
-.mail svg{width:40px;height:30px;fill:none;stroke:#fff;stroke-width:1.6}
-main{display:grid;grid-template-columns:repeat(4,var(--d));gap:calc(var(--d)*.12);--d:min(200px,20vw);align-items:center;justify-items:center}
-.logo{display:block;width:var(--d);height:var(--d)}
-.logo img{width:100%;height:100%;display:block;object-fit:contain;padding:6%}
-.c{width:var(--d);height:var(--d);border-radius:50%;display:grid;place-items:center;text-decoration:none;color:#fff;font-weight:700;font-size:calc(var(--d)*.25);letter-spacing:-.5px;line-height:1;border:calc(var(--d)*.065) solid #fff;box-shadow:0 6px 18px rgba(0,0,0,.5),inset 0 -6px 14px rgba(0,0,0,.12);-webkit-tap-highlight-color:transparent}
-.c span{transform:translateY(-4%)}
-.blog{background:var(--sky)}
-.book{background:var(--pink);animation:coin 4.35s cubic-bezier(.45,0,.25,1) infinite}
-@keyframes coin{0%{transform:perspective(600px) rotateY(0)}40%{transform:perspective(600px) rotateY(720deg)}100%{transform:perspective(600px) rotateY(720deg)}}
-@media(prefers-reduced-motion:reduce){.book{animation:none}}
-.expo{background:var(--navy)}
-.c:focus-visible{outline:2px solid #fff;outline-offset:6px}
-@media(max-width:760px){main{grid-template-columns:repeat(2,var(--d));--d:min(40vw,220px)}.wrap{--d:min(40vw,220px)}.mail{font-size:18px}}
+html,body{margin:0;background:#000;color:var(--ink)}
+body{min-height:100svh;display:grid;place-items:center;font-family:"Roboto Condensed","Arial Narrow",sans-serif;-webkit-font-smoothing:antialiased;
+ padding:max(var(--p),env(safe-area-inset-top)) max(var(--p),env(safe-area-inset-right)) max(var(--p),env(safe-area-inset-bottom)) max(var(--p),env(safe-area-inset-left))}
+/* escoge ocupa todo el ancho; debajo, neti neti la mitad y expo, blog y la e un tercio cada uno de la otra mitad */
+main{--w:min(100vw - 2*var(--p),(100svh - 2*var(--p) - 36px)*.98,1040px);--g:calc(var(--w)*.02);--r:calc(var(--w)*.045);
+ width:var(--w);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--g)}
+@media(min-width:600px) and (min-height:500px){main{--w:calc(min(100vw - 2*var(--p),(100svh - 2*var(--p))*.98,1040px)*.8)}} /* 20% más chico */
+.w{border-radius:var(--r);border:1.5px solid #48484a}
+.escoge{grid-column:span 4;--b:max(5px,calc(var(--w)*.015));border:0;position:relative;overflow:hidden;padding:calc(var(--w)*.062 + var(--b)) calc(var(--w)*.065 + var(--b)) calc(var(--w)*.066 + var(--b));color:inherit;text-decoration:none;display:block;-webkit-tap-highlight-color:transparent}
+.escoge:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.escoge::after{content:"";position:absolute;inset:0;border:var(--b) solid var(--pink);border-radius:inherit;pointer-events:none}
+/* switch de idioma: pestaña rosada unida al marco de escoge */
+.idioma{grid-column:span 4;justify-self:end;margin:0 calc(var(--w)*.07) calc(var(--g)*-1) 0;display:flex;gap:.15em;background:var(--pink);border-radius:.85em .85em 0 0;padding:.3em .35em 0;font-size:max(14px,calc(var(--w)*.026))}
+.idioma button{font:700 1em/1 "Roboto Condensed","Arial Narrow",sans-serif;color:#fff;background:none;border:0;border-radius:.57em;padding:0 .8em;min-height:2em;cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.idioma .on{background:#000}
+.idioma button:focus-visible{outline:2px solid #fff;outline-offset:1px}
+html:not([lang=en]) body [lang=en],html[lang=en] body [lang=es]{display:none}
+html[lang=en] .tag{font-size:6.7cqw;margin-block:7.26cqw 7.88cqw}
+.in{container-type:inline-size}
+/* proporciones del banner de LinkedIn: título 70%, campana un 10% más alta que las letras, bajada a todo el ancho */
+.cab{display:flex;align-items:center;justify-content:space-between}
+.cab img{width:24.8cqw;height:24.8cqw;border-radius:50%;flex:none;display:block}
+h1{font:400 25.4cqw/.88 Anton,Impact,sans-serif;letter-spacing:.17cqw;margin:0 0 0 -.3cqw;white-space:nowrap}
+.tag{font-size:6.95cqw;font-weight:300;line-height:.72;margin:7cqw 0 7.6cqw;white-space:nowrap}
+b{font-weight:700}
+.sub{font-size:4.75cqw;font-weight:300;line-height:1.55;margin:-.4em 0 -.4em;white-space:nowrap}
+.sub b{text-decoration:underline var(--pink);text-decoration-thickness:max(1px,.28cqw);text-underline-offset:.2em}
+.etiqueta{position:absolute;right:0;bottom:calc(var(--w)*.066 + var(--b));writing-mode:vertical-rl;background:var(--pink);color:#fff;font-weight:700;font-size:max(12px,calc(var(--w)*.031));line-height:1;padding:1em calc(.3em + var(--b)) 1em .35em;border-radius:.8em 0 0 .8em}
+.mitad{grid-column:span 2}
+.neti{--c:#4FB2FF;--n:max(3px,calc(var(--w)*.009));border:0;position:relative;overflow:hidden;color:var(--ink);text-decoration:none;display:flex;flex-direction:column;justify-content:center;padding-left:calc(var(--w)*.032 + var(--n));font-family:"Inter Tight","Helvetica Neue",Arial,sans-serif;-webkit-tap-highlight-color:transparent}
+.neti::after{content:"";position:absolute;inset:0;border:var(--n) solid var(--c);border-radius:inherit;pointer-events:none}
+.neti:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.neti h2{font-weight:900;font-size:calc(var(--w)*.1005);line-height:.8;letter-spacing:-.04em;margin:0 0 calc(var(--w)*.026) -.03em;white-space:nowrap}
+.neti h2 span{color:var(--c)}
+.neti p{color:#FFC643;font-weight:800;font-size:calc(var(--w)*.0332);line-height:1;letter-spacing:-.025em;margin:0;white-space:nowrap}
+.neti .etiqueta{background:var(--c);color:#000;font-family:"Roboto Condensed","Arial Narrow",sans-serif;font-size:max(11px,calc(var(--w)*.026));bottom:50%;transform:translateY(50%);padding:.9em calc(.25em + var(--n)) .9em .3em}
+.tres{grid-column:span 2;height:calc((var(--w) - 3*var(--g))/4);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--g)}
+.tres .w{border-radius:calc(var(--w)*.04);border-width:max(2px,calc(var(--w)*.006));display:grid;place-items:center}
+.tres a{color:#fff;text-decoration:none;font:600 calc(var(--w)*.076)/1 Antonio,"Roboto Condensed",sans-serif;letter-spacing:0;-webkit-tap-highlight-color:transparent}
+.tres a:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.tres span{writing-mode:vertical-rl;transform:translateX(-.1em) rotate(180deg)}
+.tres img{height:calc(var(--w)*.125);display:block}
 </style>
 </head>
 <body>
-<div class="wrap">
 <main>
-  <a class="logo" href="#"><img src="img/logo.svg" alt="Emiliano Tanco"></a>
-  <a class="c blog" href="https://emilianotanco.tumblr.com/"><span>blog</span></a>
-  <a class="c book" href="https://emilianotanco.com/escoge"><span>book</span></a>
-  <a class="c expo" href="https://drive.google.com/file/d/1oZw7gwdupzQxaa1w4BUP0_A8FBb1cHc2/view?usp=sharing"><span>expo</span></a>
+  <div class="idioma" role="group" aria-label="Idioma / Language"><button type="button" data-l="es" class="on" aria-pressed="true">ES</button><button type="button" data-l="en" aria-pressed="false">EN</button></div>
+  <!-- 1. Escoge -->
+  <a class="w escoge" data-libro="escoge" href="/escoge/es/"><div class="in">
+    <div class="cab"><h1>ESCOGE</h1><img src="/img/home-campana-v1.png" alt=""></div>
+    <p class="tag"><span lang="es">TOMA EL CONTROL DE TU VIDA <b>HOY</b></span><span lang="en">TAKE CONTROL OF YOUR LIFE <b>TODAY</b></span></p>
+    <p class="sub"><span lang="es">Visión estratégica universal a la existencia humana y<br><b>guía práctica al seleccionalismo</b></span><span lang="en">Strategic framework of human experience:<br><b>and a field guide to seleccionalismo</b></span></p>
+  </div><span class="etiqueta"><span lang="es">libro</span><span lang="en">book</span></span></a>
+  <!-- 2. Neti neti -->
+  <a class="w mitad neti" data-libro="netineti" href="/netineti/es/">
+    <h2>Neti <span>neti</span></h2>
+    <p><span lang="es">una serie de negaciones</span><span lang="en">a series of negations</span></p>
+    <span class="etiqueta"><span lang="es">libro</span><span lang="en">book</span></span>
+  </a>
+  <!-- 3. Expo, blog y la "e" -->
+  <div class="tres">
+    <a class="w" href="https://drive.google.com/file/d/1oZw7gwdupzQxaa1w4BUP0_A8FBb1cHc2/view?usp=sharing"><span>expo</span></a>
+    <a class="w" href="https://emilianotanco.tumblr.com/"><span>blog</span></a>
+    <a class="w" id="mail" href="#" aria-label="Escribir a Emiliano Tanco"><img src="/img/logo.svg" alt=""></a>
+  </div>
 </main>
-<a class="mail" id="mail" href="#" aria-label="Escribir un correo"><svg viewBox="0 0 30 22"><rect x="1" y="1" width="28" height="20"/><path d="m1 1 14 11L29 1M1 21l10-9m8 0 10 9"/></svg></a>
-</div>
 <script>
-{
-  const u = '411', d = 'emilianotanco.com', a = u + '@' + d;
-  const m = document.getElementById('mail');
-  m.href = 'mailto:' + a;
-}
+{const u='411',d='emilianotanco.com';document.getElementById('mail').href='mailto:'+u+'@'+d}
+{const bs=document.querySelectorAll('.idioma button');
+ const set=l=>{document.documentElement.lang=l;
+  bs.forEach(b=>{const on=b.dataset.l===l;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on)});
+  document.querySelectorAll('[data-libro]').forEach(a=>a.href='/'+a.dataset.libro+'/'+l+'/')};
+ bs.forEach(b=>b.addEventListener('click',()=>{set(b.dataset.l);try{localStorage.setItem('home-lang',b.dataset.l)}catch(e){}}));
+ let g='es';try{g=localStorage.getItem('home-lang')||'es'}catch(e){}
+ set(g==='en'?'en':'es');}
 </script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5101da9ecb0a438ea20ce1cec1be07a1"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
