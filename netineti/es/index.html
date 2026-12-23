@@ -127,19 +127,19 @@ body{position:relative}
 <div class="wrap">
   <div class="head">
     <h1>Neti <span>neti</span></h1>
-    <p class="sub"><span lang="es">una serie de negaciones</span><span lang="en">a series of negations</span></p>
+    <p class="sub"><span lang="es">una serie de negaciones</span></p>
   </div>
   <div class="info">
-    <p class="what"><span lang="es">Un libro para hablar en familia <br class="m">sobre qué NO es la&nbsp;IA.</span><span lang="en">A book for families to talk <br class="m">about what AI is&nbsp;NOT.</span></p>
-    <p class="pitch" lang="en">Read it aloud and make sense of today’s world. Guided by a very old idea: to understand something, start with what it is <b>not</b>.</p>
+    <p class="what"><span lang="es">Un libro para hablar en familia <br class="m">sobre qué NO es la&nbsp;IA.</span></p>
+    
     <p class="pitch" lang="es">Para leer en voz alta y entender el mundo de hoy. De la mano de una idea muy antigua: para entender algo, empieza por lo que <b>no</b> es.</p>
     <!-- Cambia href="#" por el link de Amazon cuando esté listo -->
-    <a class="buy" href="#"><span lang="es">¡Léelo ahora!</span><span lang="en">Read it now!</span></a>
+    <a class="buy" href="#"><span lang="es">¡Léelo ahora!</span></a>
   </div>
   <div class="deck" role="button" aria-label="Pasar tarjeta">
-    <div class="pg"><p><span lang="es">No es una persona</span><span lang="en">It’s not a person</span></p></div>
-    <div class="pg"><p><span lang="es">No es tu <em>amigo</em></span><span lang="en">It’s not your <em>friend</em></span></p></div>
-    <div class="pg"><p><span lang="es">No es tu <em style="color:var(--pink)">amor</em></span><span lang="en">It’s not your <em style="color:var(--pink)">love</em></span></p></div>
+    <div class="pg"><p><span lang="es">No es una persona</span></p></div>
+    <div class="pg"><p><span lang="es">No es tu <em>amigo</em></span></p></div>
+    <div class="pg"><p><span lang="es">No es tu <em style="color:var(--pink)">amor</em></span></p></div>
     <div class="dots"><i></i><i></i><i></i></div>
   </div>
 <script>
@@ -180,8 +180,10 @@ dk.addEventListener('pointercancel',()=>{x0=null});
  document.getElementById('b-en').addEventListener('click',()=>set('en'));
  let saved='es';try{saved=localStorage.getItem('netineti-lang')||'es'}catch(e){}
  const forced=document.documentElement.dataset.page;
- set(forced||saved);
- if(forced)['es','en'].forEach(l=>document.getElementById('b-'+l).addEventListener('click',()=>history.replaceState(null,'','/netineti/'+l+'/'+location.hash)));}
+ const page=document.documentElement.dataset.page;
+ if(page==='x'&&saved==='en'){location.replace('/netineti/en/'+location.hash)}
+ set(page==='en'?'en':'es');
+ ['es','en'].forEach(l=>document.getElementById('b-'+l).addEventListener('click',e=>{e.stopImmediatePropagation();try{localStorage.setItem('netineti-lang',l)}catch(_){}if(l!==(page==='en'?'en':'es'))location.href='/netineti/'+l+'/'+location.hash},true));}
 </script>
 <script>document.querySelectorAll('a.buy[href="#"]').forEach(a=>a.addEventListener('click',e=>e.preventDefault()))</script>
 </body>
