@@ -15,7 +15,7 @@ ES_T = 'Neti neti · un libro para hablar en familia sobre qué NO es la IA'
 def strip(h, other):
     # quita del <body> todo elemento marcado con el otro idioma
     head, body = h.split('<body>', 1)
-    pat = re.compile(r'<(span|p|small|div|a)\b[^>]*\slang="%s"[^>]*>.*?</\1>' % other, re.S)
+    pat = re.compile(r'<(span|p|small|div|a|h1)\b[^>]*\slang="%s"[^>]*>.*?</\1>' % other, re.S)
     body, n = pat.subn('', body)
     return head + '<body>' + body, n
 
