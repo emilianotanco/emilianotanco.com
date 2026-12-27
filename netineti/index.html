@@ -61,6 +61,11 @@ body{font-family:"Inter Tight",system-ui,sans-serif;font-weight:900;min-height:1
  .foot small{font-size:11px}.foot a{font-size:30px}
 }
 body.en [lang=es],body:not(.en) [lang=en]{display:none!important}
+.buy{transform:rotate(-4deg);animation:sac 3s ease-in-out infinite,col 6s steps(1) infinite}
+@keyframes sac{0%,70%,100%{transform:rotate(-4deg)}74%{transform:rotate(5deg) scale(1.06)}78%{transform:rotate(-7deg) scale(1.06)}82%{transform:rotate(4deg) scale(1.04)}86%{transform:rotate(-4deg)}}
+@keyframes col{0%{background:#FFC643;color:#000}26%{background:#000;color:#FFC643}76%{background:#FFC643;color:#000}}
+.buy:hover{animation-play-state:paused}
+@media (prefers-reduced-motion:reduce){.buy{animation:none}}
 </style>
 </head>
 <body>
