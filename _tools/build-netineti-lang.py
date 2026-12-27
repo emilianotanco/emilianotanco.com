@@ -26,7 +26,7 @@ for out, l, url in (('netineti/index.html', 'es', ''), ('netineti/es/index.html'
     n = og.replace('<link rel="canonical" href="https://emilianotanco.com/netineti/">', f'<link rel="canonical" href="https://emilianotanco.com/netineti/{url}">')
     n = n.replace('<meta property="og:url" content="https://emilianotanco.com/netineti/">', f'<meta property="og:url" content="https://emilianotanco.com/netineti/{url}">')
     if l == 'es':
-        n = n.replace(EN_D, ES_D).replace(EN_T, ES_T).replace('netineti-og-en-v1', 'netineti-og-es-v1')
+        n = n.replace(EN_D, ES_D).replace(EN_T, ES_T).replace('netineti-og-en-v2', 'netineti-og-es-v2')
         n = n.replace('content="en_US"', 'content="X"').replace('content="es_ES"', 'content="en_US"').replace('content="X"', 'content="es_ES"')
     h = h.replace(og, n)
     h = re.sub(r'<title>.*?</title>', f'<title>{EN_T if l == "en" else ES_T}</title>', h, count=1)
