@@ -17,10 +17,10 @@
   if (p.indexOf('/escoge') === 0) {
     document.documentElement.className = 'escoge';
     var b = '/escoge/img/campana-';
-    document.getElementById('ic-ico').href = b + 'favicon-v4.ico?v=4';
-    document.getElementById('ic-192').href = b + 'icon-192-v4.png?v=4';
-    document.getElementById('ic-512').href = b + 'icon-512-v4.png?v=4';
-    document.getElementById('ic-apple').href = b + 'apple-180-v4.png?v=4';
+    document.getElementById('ic-ico').href = b + 'favicon-v5.ico?v=5';
+    document.getElementById('ic-192').href = b + 'icon-192-v5.png?v=5';
+    document.getElementById('ic-512').href = b + 'icon-512-v5.png?v=5';
+    document.getElementById('ic-apple').href = b + 'apple-180-v5.png?v=5';
     document.title = 'Escoge · 404';
   }
 })();
@@ -36,18 +36,15 @@ a{color:inherit}
 .site{display:none}
 html:not(.escoge) #root, html.escoge #escoge{display:grid}
 
-/* ---------- RAÍZ: emilianotanco.com ---------- */
-#root{justify-items:center;gap:28px;--d:min(170px,24vw)}
-#root .logo{width:calc(var(--d)*.75);height:calc(var(--d)*.75);display:block}
-#root .logo img{width:100%;height:100%;object-fit:contain}
-.num{display:flex;align-items:center;gap:calc(var(--d)*.12);font-weight:700;font-size:calc(var(--d)*1.15);line-height:1;letter-spacing:-2px}
-.zero{width:var(--d);height:var(--d);border-radius:50%;background:var(--pink);border:calc(var(--d)*.065) solid #fff;box-shadow:0 6px 18px rgba(0,0,0,.5);display:grid;place-items:center;font-size:calc(var(--d)*.2);letter-spacing:0}
-#root h1{font-size:clamp(24px,3.4vw,34px);font-weight:700;margin:0;line-height:1.15}
-#root p{font-size:clamp(17px,2vw,20px);font-weight:400;margin:0;color:#ccc;line-height:1.4;max-width:34ch}
-.go{display:flex;gap:18px;flex-wrap:wrap;justify-content:center;margin-top:6px}
-.pill{display:inline-flex;align-items:center;min-height:48px;padding:0 26px;border-radius:99px;border:3px solid #fff;color:#fff;text-decoration:none;font-weight:700;font-size:18px}
-.pill.sky{background:var(--sky)}.pill.pink{background:var(--pink)}.pill.navy{background:var(--navy)}
-.pill:focus-visible{outline:2px solid #fff;outline-offset:5px}
+/* ---------- RAÍZ: emilianotanco.com (un solo link a la home; pasa sola a los 4 segundos) ---------- */
+#root{--p:max(16px,3vmin);--w:min(100vw - 2*var(--p),(100svh - 2*var(--p))*.82,1040px);width:var(--w);border:max(5px,calc(var(--w)*.015)) solid var(--pink);border-radius:calc(var(--w)*.045);padding:calc(var(--w)*.05);color:var(--ink);text-align:left;text-decoration:none;-webkit-tap-highlight-color:transparent}
+@media(min-width:600px) and (min-height:500px){#root{--w:calc(min(100vw - 2*var(--p),(100svh - 2*var(--p))*.82,1040px)*.85)}}
+html:not(.escoge) body{padding:0}
+#root:focus-visible{outline:2px solid #fff;outline-offset:3px}
+#root .in{container-type:inline-size;min-width:0}
+#root h1{display:flex;justify-content:space-between;margin:0;font:400 68.8cqw/.9 Anton,Impact,sans-serif}
+#root p{margin:3.6cqw 0 -1.2cqw;font-size:13.4cqw;font-weight:300;line-height:.9;white-space:nowrap}
+#root b{font-weight:700}
 
 /* ---------- ESCOGE: /escoge (sin animaciones) ---------- */
 #escoge{justify-items:center;gap:22px;color:var(--ink);position:relative;max-width:760px}
@@ -69,15 +66,13 @@ html:not(.escoge) #root, html.escoge #escoge{display:grid}
 <body>
 
 <!-- ===== emilianotanco.com ===== -->
-<div class="site" id="root">
-  <div class="num" aria-label="404"><span>4</span><span class="zero" aria-hidden="true">nothing</span><span>4</span></div>
-  <h1>No blog, no book, no expo here.<br>Just a zero.</h1>
-  <p>The page you're looking for left without a forwarding address.</p>
-  <div class="go">
-    <a class="pill sky" href="/">back home</a>
-    <a class="pill pink" href="/escoge/">go to escoge</a>
-  </div>
-</div>
+<a class="site" id="root" href="/" aria-label="404. Go to emilianotanco.com"><div class="in">
+  <h1><span>4</span><span>0</span><span>4</span></h1>
+  <p>emilianotanco<b>.com</b></p>
+</div></a>
+<script>
+if (!document.documentElement.classList.contains('escoge')) setTimeout(function(){ location.replace('/'); }, 4000);
+</script>
 
 <!-- ===== emilianotanco.com/escoge ===== -->
 <div class="site" id="escoge">
