@@ -97,6 +97,25 @@ html[lang=en] .neti .que{font-size:calc(var(--w)*.0329)}
 .tres a:focus-visible{outline:2px solid #fff;outline-offset:3px}
 .tres span{writing-mode:vertical-rl;transform:translateX(-.1em) rotate(180deg)}
 .tres img{height:calc(var(--w)*.125);display:block}
+/* === neti neti como la tapa del libro: celeste arriba, negro abajo === */
+.neti{background:#000;padding:0;justify-content:flex-start}
+.neti h2,html[lang=en] .neti h2{flex:0 0 61%;display:flex;align-items:center;margin:0;padding:calc(var(--w)*.004) 0 0 calc(var(--w)*.0385);background:var(--c);color:#000;font-size:calc(var(--w)*.112);line-height:1}
+.neti h2 span{color:inherit;margin-left:.15em}
+.neti .que,html[lang=en] .neti .que{flex:1;display:flex;align-items:center;padding:0 0 calc(var(--w)*.006) calc(var(--w)*.041);color:#fff;font:900 calc(var(--w)*.0292)/1.2 "Inter Tight","Helvetica Neue",Arial,sans-serif;letter-spacing:-.04em}
+.neti .no{display:inline-block;background:#FFC643;color:#000;animation:none;line-height:1;border-radius:.14em;padding:.04em .2em .06em .17em;margin:0 .08em;transform:rotate(-6deg)}
+/* el "NO" salta y se inclina para el otro lado cada 2 s, siempre amarillo */
+@media(prefers-reduced-motion:no-preference){.neti .no{animation:salto 4s ease-in-out infinite}}
+@keyframes salto{0%,41%{transform:rotate(-6deg)}45.5%{transform:scale(1.14) rotate(4deg)}51%,91%{transform:rotate(6deg)}95.5%{transform:scale(1.14) rotate(-4deg)}100%{transform:rotate(-6deg)}}
+/* escoge y neti neti: cada línea de texto llega al borde derecho del título */
+.l1,.l2{display:block}
+.sub{line-height:1.2;margin:-.2em 0 -.15em}
+.sub .l1{font-size:4.88cqw}.sub .l2{font-size:7.73cqw;margin-top:.14em}
+html[lang=en] .sub .l1{font-size:6.06cqw}html[lang=en] .sub .l2{font-size:6.92cqw;margin-top:.16em}
+.neti h2,html[lang=en] .neti h2{flex-basis:56%}
+.neti .que{white-space:nowrap}
+.neti .l1{font-size:calc(var(--w)*.0317)}.neti .l2{font-size:calc(var(--w)*.0408);margin-top:.1em}
+html[lang=en] .neti .l1{font-size:calc(var(--w)*.0367)}html[lang=en] .neti .l2{font-size:calc(var(--w)*.0411);margin-top:.1em}
+.neti .que,html[lang=en] .neti .que{line-height:1.14}
 </style>
 </head>
 <body>
@@ -107,13 +126,12 @@ html[lang=en] .neti .que{font-size:calc(var(--w)*.0329)}
   <a class="w escoge" data-libro="escoge" href="/escoge/es/"><div class="in">
     <div class="cab"><h1>ESCOGE</h1><span class="campana" aria-hidden="true"><span><img src="/img/home-campana-v2.png" alt=""><img src="/img/home-campana-v2.png" alt=""></span></span></div>
     <p class="tag"><span lang="es">TOMA EL CONTROL DE TU VIDA <b>HOY</b></span><span lang="en">TAKE CONTROL OF YOUR LIFE <b>TODAY</b></span></p>
-    <p class="sub"><span lang="es">Visión estratégica universal a la existencia humana y<br><b>guía práctica al seleccionalismo</b></span><span lang="en">Strategic framework of human experience:<br><b>and a field guide to seleccionalismo</b></span></p>
+    <p class="sub"><span lang="es"><span class="l1">Visión estratégica universal a la existencia humana y</span> <b class="l2">guía práctica al seleccionalismo</b></span><span lang="en"><span class="l1">Strategic framework of human experience:</span> <b class="l2">and a field guide to seleccionalismo</b></span></p>
   </div></a>
   <!-- 2. Neti neti -->
   <a class="w mitad neti" data-libro="netineti" href="/netineti/es/">
     <h2>Neti <span>neti</span></h2>
-    <p><span lang="es">una serie de negaciones</span><span lang="en">a series of negations</span></p>
-    <p class="que"><span lang="es">un libro para hablar en familia sobre qué <i class="no">NO</i> es la IA</span><span lang="en">a book for families to talk about what AI is <i class="no">NOT</i></span></p>
+    <p class="que"><span lang="es"><span class="l1">un libro para hablar en familia</span> <span class="l2">sobre qué <i class="no">NO</i> es la IA</span></span><span lang="en"><span class="l1">a book for families to talk</span> <span class="l2">about what AI is <i class="no">NOT</i></span></span></p>
   </a>
   <!-- 3. Expo, blog y la "e" -->
   <div class="tres">
